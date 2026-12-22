@@ -201,19 +201,19 @@
     {
       "type": "launcher",
       "id": "linux-x64",
-      "version": "0.11.2",
-      "filename": "Brickline-0.11.2-linux-x64.AppImage",
-      "size": 145764778,
-      "url": "https://github.com/nothsaaaa/brickline-downloads/releases/download/v1/Brickline-0.11.2-linux-x64.AppImage",
+      "version": "0.11.3",
+      "filename": "Brickline-0.11.3-linux-x64.AppImage",
+      "size": 145764753,
+      "url": "https://github.com/nothsaaaa/brickline-downloads/releases/download/v1/Brickline-0.11.3-linux-x64.AppImage",
       "name": "Brickline Launcher — Linux x64"
     },
     {
       "type": "launcher",
       "id": "win32-x64",
-      "version": "0.11.2",
-      "filename": "Brickline-0.11.2-win32-x64.zip",
-      "size": 179691221,
-      "url": "https://github.com/nothsaaaa/brickline-downloads/releases/download/v1/Brickline-0.11.2-win32-x64.zip",
+      "version": "0.11.3",
+      "filename": "Brickline-0.11.3-win32-x64.zip",
+      "size": 179691222,
+      "url": "https://github.com/nothsaaaa/brickline-downloads/releases/download/v1/Brickline-0.11.3-win32-x64.zip",
       "name": "Brickline Launcher — Windows x64"
     }
   ],
