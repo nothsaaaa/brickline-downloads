@@ -14,11 +14,11 @@
       "type": "client",
       "id": "2008m",
       "revision": 1,
-      "filename": "client-2008m-1.zip",
-      "size": 15942306,
+      "filename": "client-2008m-1-clean.zip",
+      "size": 16082862,
       "sha256": "f59ccf8b7991fc5958ee14eb875b1e5445f613ee6bcdaaf29c44e27a860f39ff",
       "fingerprint": "fed5e589eef1d6dd2cee3a47358165c3fb9224e07e3f907559640a28274bf4e1",
-      "url": "https://github.com/nothsaaaa/brickline-downloads/releases/download/v1/client-2008m-1.zip"
+      "url": "https://github.com/nothsaaaa/brickline-downloads/releases/download/v1/client-2008m-1-clean.zip"
     },
     {
       "type": "client",
