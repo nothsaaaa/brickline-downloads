@@ -221,9 +221,9 @@
     {
       "type": "bundle",
       "id": "brickline-content",
-      "revision": 2,
+      "revision": 3,
       "filename": "bundle-brickline-content.zip",
-      "size": 1034244514,
+      "size": 1035275584,
       "sha256": "8fae3278a6690abbab92d3251ccabb04c29154362d3eb04cc859fb8d8a004992",
       "fingerprint": "9a3e3b3e3eadae1deaa235cfcdf56a25d0d69f48b57d73fed12f70dfbdf536ad",
       "url": "https://github.com/nothsaaaa/brickline-downloads/releases/download/v1/bundle-brickline-content.zip",
