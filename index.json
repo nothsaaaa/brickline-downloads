@@ -191,9 +191,9 @@
       "type": "place",
       "id": "brickline",
       "name": "Brickline",
-      "revision": 3,
+      "revision": 4,
       "filename": "place-brickline.zip",
-      "size": 55931056,
+      "size": 55931070,
       "sha256": "24c9d25f56648b34ef4115d78631d7f443dc21df660d2e9566634073257d27d0",
       "fingerprint": "67e25427141cbbf704cca171ae9fd62c34448d72d7e06f86e18667652fb01a68",
       "url": "https://github.com/nothsaaaa/brickline-downloads/releases/download/v1/place-brickline.zip"
